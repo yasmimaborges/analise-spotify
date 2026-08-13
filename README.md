@@ -15,13 +15,13 @@ Explorar um dataset real de músicas para responder perguntas como:
 - **matplotlib** — visualização de dados
 - **Google Colab** — ambiente de desenvolvimento
 
-## 📊Principais descobertas
+## Principais descobertas
 
 - O gênero **pop** apresenta a maior popularidade média entre as músicas analisadas.
 - O gênero **rap** lidera em dançabilidade, seguido por latin e r&b.
 - O **rock** aparece como o gênero menos dançante do dataset.
 
-## 📁Sobre o dataset
+## Sobre o dataset
 
 O dataset contém ~32.000 músicas com 23 atributos cada, incluindo popularidade, gênero, dançabilidade, energia e outras características de áudio.
 
